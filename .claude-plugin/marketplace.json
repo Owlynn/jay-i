@@ -1,0 +1,21 @@
+{
+  "name": "jay-i",
+  "owner": {
+    "name": "Jay"
+  },
+  "metadata": {
+    "description": "Les skills de Jay, réutilisables sur tous ses projets",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "frontend-design",
+      "description": "Design visuel distinctif et assumé, loin des clichés de sites générés (source : anthropics/skills, licence Apache 2.0)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/frontend-design"
+      ]
+    }
+  ]
+}
