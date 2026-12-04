@@ -7,7 +7,17 @@ Ma bibliothèque de skills Claude, rangée à un seul endroit et utilisable sur 
 | Plugin | Ce qu'elle fait | Source |
 | --- | --- | --- |
 | `catalogue-jay-i` | À l'ouverture d'un projet, signale les skills de jay-i pas encore actives, et aide à choisir et activer les utiles | Jay |
+| `nouveau-projet-jay` | Démarrer un nouveau site avec ma recette (Nuxt ou HTML simple, Supabase, Vercel) et les protections dès le départ | Jay |
+| `deploiement-vercel` | Mettre en ligne sur Vercel sans risque : aperçu vérifié, puis production seulement avec mon accord | Jay |
+| `check-avant-mise-en-ligne` | Vérifier un site avant sa mise en ligne : mobile, accessibilité, images, référencement, sécurité, formulaires, textes | Jay |
+| `ta-voix` | Mes règles d'écriture pour les textes des sites (français, sans tiret long, ton simple) | Jay |
 | `frontend-design` | Design visuel distinctif, loin des clichés de sites générés | [anthropics/skills](https://github.com/anthropics/skills), licence Apache 2.0 |
+| `webapp-testing` | Ouvrir le site dans un vrai navigateur, prendre des captures, lire la console | [anthropics/skills](https://github.com/anthropics/skills), licence Apache 2.0 |
+| `skill-creator` | Créer, améliorer et tester des skills | [anthropics/skills](https://github.com/anthropics/skills), licence Apache 2.0 |
+| `supabase` | Base, sécurité RLS, stockage, fonctions, migrations, dépannage Supabase | [supabase/agent-skills](https://github.com/supabase/agent-skills), licence MIT |
+| `postgres-best-practices` | Schéma, index, requêtes et performances Postgres | [supabase/agent-skills](https://github.com/supabase/agent-skills), licence MIT |
+
+Les skills copiées gardent leur licence d'origine dans leur dossier (`LICENSE.txt`). Pour les mettre à jour, recopier le dossier depuis le dépôt source.
 
 ## Utiliser une skill dans un projet
 

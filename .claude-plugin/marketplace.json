@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Les skills de Jay, réutilisables sur tous ses projets",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -25,6 +25,78 @@
       "strict": false,
       "skills": [
         "./skills/frontend-design"
+      ]
+    },
+    {
+      "name": "ta-voix",
+      "description": "Les règles d'écriture de Jay pour les textes de ses sites : français, sans tiret long, ton simple et chaleureux, boutons clairs",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ta-voix"
+      ]
+    },
+    {
+      "name": "nouveau-projet-jay",
+      "description": "Démarrer un nouveau site avec la recette de Jay (Nuxt ou HTML simple, Supabase, Vercel) et les protections dès le départ",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/nouveau-projet-jay"
+      ]
+    },
+    {
+      "name": "deploiement-vercel",
+      "description": "Mettre en ligne sur Vercel sans risque : aperçu vérifié, puis production seulement avec l'accord de Jay",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/deploiement-vercel"
+      ]
+    },
+    {
+      "name": "check-avant-mise-en-ligne",
+      "description": "Vérifier un site avant sa mise en ligne : mobile, accessibilité, images, référencement, sécurité, formulaires, textes",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/check-avant-mise-en-ligne"
+      ]
+    },
+    {
+      "name": "webapp-testing",
+      "description": "Ouvrir le site dans un vrai navigateur pour le tester, prendre des captures et lire la console (source : anthropics/skills, licence Apache 2.0)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/webapp-testing"
+      ]
+    },
+    {
+      "name": "skill-creator",
+      "description": "Créer, améliorer et tester des skills (source : anthropics/skills, licence Apache 2.0)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/skill-creator"
+      ]
+    },
+    {
+      "name": "supabase",
+      "description": "Tout ce qui touche à Supabase : base, sécurité RLS, stockage, fonctions, migrations, dépannage (source : supabase/agent-skills, licence MIT)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/supabase"
+      ]
+    },
+    {
+      "name": "postgres-best-practices",
+      "description": "Bonnes pratiques Postgres : schéma, index, requêtes, performances (source : supabase/agent-skills, licence MIT)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/supabase-postgres-best-practices"
       ]
     }
   ]
