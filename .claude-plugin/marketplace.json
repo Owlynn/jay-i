@@ -9,6 +9,16 @@
   },
   "plugins": [
     {
+      "name": "catalogue-jay-i",
+      "description": "À l'ouverture d'un projet, signale les skills de jay-i pas encore actives et aide à choisir et activer celles qui sont utiles",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/catalogue-jay-i"
+      ],
+      "hooks": "./hooks/hooks.json"
+    },
+    {
       "name": "frontend-design",
       "description": "Design visuel distinctif et assumé, loin des clichés de sites générés (source : anthropics/skills, licence Apache 2.0)",
       "source": "./",
