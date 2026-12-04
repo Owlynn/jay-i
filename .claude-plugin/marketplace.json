@@ -98,6 +98,16 @@
       "skills": [
         "./skills/supabase-postgres-best-practices"
       ]
+    },
+    {
+      "name": "claude-seo",
+      "description": "Audit et amélioration du référencement : technique, contenu, données structurées, SEO local, visibilité dans les IA, plan d'action (source : AgriciDaniel/claude-seo v2.7.1, licence MIT)",
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/claude-seo",
+        "sha": "b209a0976b2bf5b1363c537c2505a53c2680316f"
+      },
+      "strict": true
     }
   ]
 }

@@ -16,8 +16,11 @@ Ma bibliothèque de skills Claude, rangée à un seul endroit et utilisable sur 
 | `skill-creator` | Créer, améliorer et tester des skills | [anthropics/skills](https://github.com/anthropics/skills), licence Apache 2.0 |
 | `supabase` | Base, sécurité RLS, stockage, fonctions, migrations, dépannage Supabase | [supabase/agent-skills](https://github.com/supabase/agent-skills), licence MIT |
 | `postgres-best-practices` | Schéma, index, requêtes et performances Postgres | [supabase/agent-skills](https://github.com/supabase/agent-skills), licence MIT |
+| `claude-seo` | Audit complet du référencement et plan d'action : technique, contenu, données structurées, SEO local, visibilité dans les IA. Lancer `/seo setup` une fois, puis `/seo audit <url>` | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) v2.7.1, licence MIT, installée depuis son dépôt (version figée) |
 
 Les skills copiées gardent leur licence d'origine dans leur dossier (`LICENSE.txt`). Pour les mettre à jour, recopier le dossier depuis le dépôt source.
+
+`claude-seo` est trop grosse pour être copiée (29 skills, 20 agents, scripts Python) : le catalogue pointe vers son dépôt d'origine, figé sur une version précise. Pour la mettre à jour, remplacer le `sha` dans `.claude-plugin/marketplace.json` après avoir relu les changements.
 
 ## Utiliser une skill dans un projet
 
